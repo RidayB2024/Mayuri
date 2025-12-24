@@ -1,2 +1,0 @@
-Hi i.txt file
-modified i.txt

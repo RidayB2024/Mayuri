@@ -1,2 +1,0 @@
-hi g.txt file
-modified g.txt
